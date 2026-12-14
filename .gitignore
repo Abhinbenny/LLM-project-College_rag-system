@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets / environment
+.env
+.env.*
+!.env.example
+
+# Runtime-generated data (user uploads and the vector index)
+storage/uploads/*
+storage/vector_store/*
+!storage/uploads/.gitkeep
+!storage/vector_store/.gitkeep
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
